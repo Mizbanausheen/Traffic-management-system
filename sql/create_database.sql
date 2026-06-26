@@ -1,0 +1,2 @@
+CREATE DATABASE TrafficManagementSystem;
+USE TrafficManagementSystem;
